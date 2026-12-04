@@ -17,7 +17,7 @@
     "html": "Source: <a href=\"https://loweef.io/en/crypto-futures-fee-index/\">loweef Crypto Futures Fee Index</a> (CC BY 4.0)"
   },
   "asOf": "2026-11-13",
-  "generatedAt": "2026-11-17T05:00:13.592Z",
+  "generatedAt": "2026-12-04T07:47:31.668Z",
   "staleDays": 120,
   "units": {
     "fees": "percent of notional per fill",
@@ -25,7 +25,7 @@
   },
   "definitions": {
     "userRebatePct": "Total share of each trading fee returned to the trader. null = no rebate via loweef.",
-    "effectiveTakerFeePct": "takerFeePct × (1 − userRebatePct/100).",
+    "effectiveTakerFeePct": "takerFeePct × (1 − userRebatePct/100). Where an exchange calculates commission on a reduced fee basis, the rebate uses that basis instead (see the row notes).",
     "welcomeBoost": "Higher userRebatePct during the first N weeks after linking an account; null when none.",
     "lastChecked": "Date the row was last checked against the exchange's official fee page. Rows older than staleDays are removed."
   },
@@ -48,11 +48,16 @@
         "weeks": 2,
         "userRebatePct": 65
       },
-      "effectiveTakerFeePct": 0.0202,
-      "effectiveMakerFeePct": 0,
+      "effectiveTakerFeePct": 0.0268,
+      "effectiveMakerFeePct": -0.0001,
       "lastChecked": "2026-11-13",
       "source": "https://help.grvt.io/en/articles/9614699-how-does-grvt-s-fee-model-work",
-      "notes": []
+      "notes": [
+        {
+          "field": "effectiveTakerFeePct",
+          "text": "Grvt calculates commission on the taker fee minus a platform-wide maker-rebate offset of 0.012% of taker volume; the effective fees use that basis (rebate = (takerFeePct − offset) × userRebatePct/100). The standard fee you pay is unchanged."
+        }
+      ]
     },
     {
       "id": "binance",
@@ -216,5 +221,5 @@
       "notes": []
     }
   ],
-  "contentHash": "25cde68d"
+  "contentHash": "1032a76c"
 }

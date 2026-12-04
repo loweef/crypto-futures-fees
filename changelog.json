@@ -8,6 +8,31 @@
   },
   "entries": [
     {
+      "date": "2026-12-04",
+      "contentHash": "1032a76c",
+      "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-04.json",
+      "summary": [
+        "Grvt effectiveTakerFeePct 0.0202 → 0.0268",
+        "Grvt effectiveMakerFeePct 0 → -0.0001"
+      ],
+      "changes": [
+        {
+          "type": "changed",
+          "exchange": "Grvt",
+          "field": "effectiveTakerFeePct",
+          "from": 0.0202,
+          "to": 0.0268
+        },
+        {
+          "type": "changed",
+          "exchange": "Grvt",
+          "field": "effectiveMakerFeePct",
+          "from": 0,
+          "to": -0.0001
+        }
+      ]
+    },
+    {
       "date": "2026-11-17",
       "contentHash": "25cde68d",
       "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-11-17.json",
