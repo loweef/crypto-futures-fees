@@ -4,7 +4,7 @@
 
 Standard (VIP 0) taker and maker fees on USDT-margined perpetual futures, by exchange. Every row carries the date it was last checked against the exchange's official fee page and a link to that page. CSV and JSON, licensed CC BY 4.0.
 
-- Data as of: **2026-11-13** (latest row check date)
+- Data as of: **2026-12-16** (latest row check date)
 - Source: loweef Crypto Futures Fee Index — https://loweef.io/en/crypto-futures-fee-index/ (method and FAQ)
 
 ## Fees only (current data)
@@ -14,7 +14,7 @@ From `fees-only.csv` / `fees-only.json`. Fees are in percent of notional per fil
 | Exchange | Taker | Maker | Last checked | Official source |
 |---|---|---|---|---|
 | Grvt | 0.045% | -0.0001% | 2026-11-13 | https://help.grvt.io/en/articles/9614699-how-does-grvt-s-fee-model-work |
-| Binance | 0.05% | 0.02% | 2026-10-12 | https://www.binance.com/en/fee/futureFee |
+| Binance | 0.05% | 0.02% | 2026-12-16 | https://www.binance.com/en/fee/futureFee |
 | BingX | 0.05% | 0.02% | 2026-10-16 | https://bingx.com/en/support/costs/futures |
 | Gate | 0.05% | 0.02% | 2026-11-12 | https://www.gate.com/fee |
 | Kraken | 0.05% | 0.02% | 2026-10-12 | https://www.kraken.com/features/fee-schedule |
@@ -63,7 +63,7 @@ Disclosure: loweef is a fee-rebate service with affiliate ties to some of the li
 | Exchange | Type | User rebate | Welcome boost | Effective taker |
 |---|---|---|---|---|
 | Grvt | partner | 55% | 65% for 2 weeks | 0.0268% |
-| Binance | reference | — | — | 0.05% |
+| Binance | partner | 25% | 35% for 2 weeks | 0.0375% |
 | BingX | partner | 60% | 70% for 2 weeks | 0.02% |
 | Gate | partner | 65% | 75% for 2 weeks | 0.0175% |
 | Kraken | reference | — | — | 0.05% |
@@ -104,6 +104,8 @@ Citation metadata: `CITATION.cff` and `.zenodo.json` describe the same dataset; 
 
 ## Recent changes
 
+- 2026-12-17: Added Binance
+- 2026-12-16: Removed Binance
 - 2026-12-04: Grvt effectiveTakerFeePct 0.0202 → 0.0268; Grvt effectiveMakerFeePct 0 → -0.0001
 - 2026-11-17: Bitunix welcomeBoost none → 80 for 2 weeks; OrangeX welcomeBoost none → 80 for 2 weeks
 - 2026-11-16: Added Grvt
@@ -112,7 +114,5 @@ Citation metadata: `CITATION.cff` and `.zenodo.json` describe the same dataset; 
 - 2026-11-06: Added Bitunix
 - 2026-11-05: Added OrangeX
 - 2026-11-04: Added Toobit
-- 2026-10-20: Removed AlphaX; Bybit userRebatePct none → 37; Bybit effectiveTakerFeePct 0.055 → 0.0347; Bybit effectiveMakerFeePct 0.02 → 0.0126; Bybit lastChecked 2026-10-12 → 2026-10-16; Bybit welcomeBoost none → 47 for 2 weeks
-- 2026-10-17: MEXC lastChecked 2026-10-08 → 2026-10-16
 
 Exchanges change their fees. Check the exchange before you trade. This data is information, not financial advice.

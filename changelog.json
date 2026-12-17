@@ -8,6 +8,34 @@
   },
   "entries": [
     {
+      "date": "2026-12-17",
+      "contentHash": "850f70f8",
+      "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-17.json",
+      "summary": [
+        "Added Binance"
+      ],
+      "changes": [
+        {
+          "type": "added",
+          "exchange": "Binance"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "contentHash": "ac6795a2",
+      "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-16.json",
+      "summary": [
+        "Removed Binance"
+      ],
+      "changes": [
+        {
+          "type": "removed",
+          "exchange": "Binance"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "contentHash": "1032a76c",
       "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-04.json",

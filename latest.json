@@ -16,8 +16,8 @@
     "url": "https://loweef.io/en/crypto-futures-fee-index/",
     "html": "Source: <a href=\"https://loweef.io/en/crypto-futures-fee-index/\">loweef Crypto Futures Fee Index</a> (CC BY 4.0)"
   },
-  "asOf": "2026-11-13",
-  "generatedAt": "2026-12-04T07:47:31.668Z",
+  "asOf": "2026-12-16",
+  "generatedAt": "2026-12-17T21:41:45.529Z",
   "staleDays": 120,
   "units": {
     "fees": "percent of notional per fill",
@@ -62,14 +62,17 @@
     {
       "id": "binance",
       "name": "Binance",
-      "kind": "reference",
+      "kind": "partner",
       "takerFeePct": 0.05,
       "makerFeePct": 0.02,
-      "userRebatePct": null,
-      "welcomeBoost": null,
-      "effectiveTakerFeePct": 0.05,
-      "effectiveMakerFeePct": 0.02,
-      "lastChecked": "2026-10-12",
+      "userRebatePct": 25,
+      "welcomeBoost": {
+        "weeks": 2,
+        "userRebatePct": 35
+      },
+      "effectiveTakerFeePct": 0.0375,
+      "effectiveMakerFeePct": 0.015,
+      "lastChecked": "2026-12-16",
       "source": "https://www.binance.com/en/fee/futureFee",
       "notes": []
     },
@@ -221,5 +224,5 @@
       "notes": []
     }
   ],
-  "contentHash": "1032a76c"
+  "contentHash": "850f70f8"
 }
