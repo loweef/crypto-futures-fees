@@ -8,6 +8,50 @@
   },
   "entries": [
     {
+      "date": "2026-12-18",
+      "contentHash": "a7e241e4",
+      "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-18.json",
+      "summary": [
+        "Binance userRebatePct 25 → 20",
+        "Binance effectiveTakerFeePct 0.0375 → 0.04",
+        "Binance effectiveMakerFeePct 0.015 → 0.016",
+        "Binance welcomeBoost 35 for 2 weeks → none"
+      ],
+      "changes": [
+        {
+          "type": "changed",
+          "exchange": "Binance",
+          "field": "userRebatePct",
+          "from": 25,
+          "to": 20
+        },
+        {
+          "type": "changed",
+          "exchange": "Binance",
+          "field": "effectiveTakerFeePct",
+          "from": 0.0375,
+          "to": 0.04
+        },
+        {
+          "type": "changed",
+          "exchange": "Binance",
+          "field": "effectiveMakerFeePct",
+          "from": 0.015,
+          "to": 0.016
+        },
+        {
+          "type": "changed",
+          "exchange": "Binance",
+          "field": "welcomeBoost",
+          "from": {
+            "weeks": 2,
+            "userRebatePct": 35
+          },
+          "to": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "contentHash": "850f70f8",
       "snapshot": "https://loweef.io/data/fees/v1/snapshots/2026-12-17.json",

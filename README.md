@@ -63,7 +63,7 @@ Disclosure: loweef is a fee-rebate service with affiliate ties to some of the li
 | Exchange | Type | User rebate | Welcome boost | Effective taker |
 |---|---|---|---|---|
 | Grvt | partner | 55% | 65% for 2 weeks | 0.0268% |
-| Binance | partner | 25% | 35% for 2 weeks | 0.0375% |
+| Binance | partner | 20% | — | 0.04% |
 | BingX | partner | 60% | 70% for 2 weeks | 0.02% |
 | Gate | partner | 65% | 75% for 2 weeks | 0.0175% |
 | Kraken | reference | — | — | 0.05% |
@@ -104,6 +104,7 @@ Citation metadata: `CITATION.cff` and `.zenodo.json` describe the same dataset; 
 
 ## Recent changes
 
+- 2026-12-18: Binance userRebatePct 25 → 20; Binance effectiveTakerFeePct 0.0375 → 0.04; Binance effectiveMakerFeePct 0.015 → 0.016; Binance welcomeBoost 35 for 2 weeks → none
 - 2026-12-17: Added Binance
 - 2026-12-16: Removed Binance
 - 2026-12-04: Grvt effectiveTakerFeePct 0.0202 → 0.0268; Grvt effectiveMakerFeePct 0 → -0.0001
@@ -113,6 +114,5 @@ Citation metadata: `CITATION.cff` and `.zenodo.json` describe the same dataset; 
 - 2026-11-09: Removed MEXC
 - 2026-11-06: Added Bitunix
 - 2026-11-05: Added OrangeX
-- 2026-11-04: Added Toobit
 
 Exchanges change their fees. Check the exchange before you trade. This data is information, not financial advice.
